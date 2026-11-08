@@ -1,0 +1,6 @@
+# Binaries
+/foldersync
+foldersync.exe
+*.exe
+sync-data/
+*.db
